@@ -76,7 +76,7 @@
   function setMenu(open) {
     if (!menu) return;
     menuBtn.setAttribute('aria-expanded', open);
-    menuBtn.querySelector('.mb-l').textContent = open ? 'Close' : 'Menu';
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
     if (open) { menu.hidden = false; requestAnimationFrame(function () { menu.classList.add('open'); }); root.classList.add('menu-open'); lenis && lenis.stop(); var f = $('.mi', menu); f && f.focus(); }
     else { menu.classList.remove('open'); root.classList.remove('menu-open'); lenis && lenis.start(); setTimeout(function () { if (!menu.classList.contains('open')) menu.hidden = true; }, 700); }
   }
