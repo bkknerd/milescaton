@@ -1,5 +1,4 @@
 <footer class="ft" data-theme="black">
-  <div class="kick sm"><span>{{ site.footer.label }}</span><span>{{ site.footer.aside }}</span></div>
   <div class="ft-top">
     <div class="now"><p>{{ site.footer.now | mdi | safe }}</p></div>
     {% if site.footer.photo %}<figure class="ft-pic" data-cursor="View">{% img site.footer.photo, site.footer.photo_alt, "", "(max-width: 900px) 62vw, 16vw" %}</figure>{% endif %}
