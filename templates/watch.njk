@@ -10,7 +10,6 @@ next: { url: "/portraits/", title: "Photos", italic: "", aside: "" }
 ---
 {%- set first = videos.reels[0] %}
 <section class="scr" id="screen" data-theme="black">
-  <div class="kick sm"><span>{{ videos.label }}</span><span>{{ videos.reels | length }} videos{% if videos.aside %} · {{ videos.aside }}{% endif %}</span></div>
   <div class="scr-head">
     <h1 class="hd-slab">{{ videos.title }} <span class="it">{{ videos.italic }}</span></h1>
     <p>{{ videos.intro }}</p>
