@@ -10,7 +10,6 @@ next: { url: "/story/", title: "Story", italic: "", aside: "" }
 ---
 {%- set items = press.items | sortPress %}
 <section class="pr" id="press" data-theme="cream">
-  <div class="kick sm"><span>{{ press.label }}</span><span>{{ items | length }} stories{% if press.aside %} · {{ press.aside }}{% endif %}</span></div>
   <div class="pr-head">
     <h1 class="hd-slab">{{ press.title }} <span class="it">{{ press.italic }}</span></h1>
     <p>{{ press.intro }}</p>

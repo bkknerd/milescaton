@@ -425,7 +425,7 @@ button{font:inherit}
 .nav{justify-self:center}
 .nav a[aria-current="page"]::after{transform:scaleX(1)}
 .hdr-r{display:flex;align-items:center;gap:22px;justify-self:end}
-.menu-btn{display:none;align-items:center;gap:10px;padding:6px 0}
+.menu-btn{display:none;align-items:center;gap:10px;padding:10px 0}
 .mb-x{position:relative;width:22px;height:10px}
 .mb-x i{position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform .5s cubic-bezier(.7,0,.2,1),top .5s}
 .mb-x i:first-child{top:0}.mb-x i:last-child{top:8px}
