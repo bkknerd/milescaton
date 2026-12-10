@@ -26,7 +26,6 @@ jsonld: '{"@context":"https://schema.org","@type":"WebSite","name":"Miles Caton"
 
 {% if home.show_overture %}
 <section class="ov" id="overture" data-theme="cream">
-  <div class="kick sm"><span>{{ home.overture.label }}</span><span>{{ home.overture.aside }}</span></div>
   <p class="ov-text" id="ovtext">{% for b in home.overture.blocks %}{% if b.type == "photo" %} <span class="pic" style="--fp:{{ b.focus or '50% 30%' }}">{% img b.image, "", "", "160px" %}</span> {% else %}{{ b.text | mdi | safe }} {% endif %}{% endfor %}</p>
   {% if home.overture.link_url %}<a class="ov-link sm" href="{{ home.overture.link_url }}" data-cursor="Read">{{ home.overture.link_label }} <span class="ar" aria-hidden="true">→</span></a>{% endif %}
 </section>
@@ -34,7 +33,6 @@ jsonld: '{"@context":"https://schema.org","@type":"WebSite","name":"Miles Caton"
 
 {% if home.show_now %}{% set n = home.now %}
 <section class="nowp" id="now" data-theme="black">
-  <div class="kick sm"><span>{{ n.label }}</span><span>{{ n.aside }}</span></div>
   <div class="nowp-grid">
     <div class="nowp-copy">
       <p class="sm nowp-k">{{ n.kicker }}</p>
@@ -49,7 +47,6 @@ jsonld: '{"@context":"https://schema.org","@type":"WebSite","name":"Miles Caton"
 
 {% if home.show_chapters %}
 <section class="chs" id="chapters" data-theme="cream">
-  <div class="kick sm"><span>{{ home.chapters.label }}</span><span>{{ home.chapters.aside }}</span></div>
   <ol class="ch-list">
     {%- for c in home.chapters.items %}
     <li><a class="ch-row" href="{{ c.url }}" data-i="{{ loop.index0 }}" data-cursor="Enter">
@@ -65,7 +62,6 @@ jsonld: '{"@context":"https://schema.org","@type":"WebSite","name":"Miles Caton"
 
 {% if home.show_press %}{% set latest = press.items | sortPress | take(home.press.count or 3) %}
 <section class="prs" id="home-press" data-theme="cream">
-  <div class="kick sm"><span>{{ home.press.label }}</span><span>{{ home.press.aside }}</span></div>
   <ol class="pr-list">
     {%- for it in latest %}
     <li class="pr-item"><a class="pr-row" href="{{ it.url }}" target="_blank" rel="noopener" data-cursor="Read">

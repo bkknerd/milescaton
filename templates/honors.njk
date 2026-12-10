@@ -10,7 +10,6 @@ next: { url: "/press/", title: "Press", italic: "", aside: "" }
 ---
 {%- set total = (honors.won | length) + (honors.nominated | length) %}
 <section class="hon" id="honors" data-theme="red">
-  <div class="kick sm wrapx"><span>{{ honors.label }}</span><span>{{ honors.aside }}</span></div>
   <div class="hon-head">
     <h1 class="n"><span id="honN" data-count="{{ total }}">{{ total }}</span><span class="vh"> honors</span></h1>
     <p>{{ honors.intro | mdi | safe }}</p>
